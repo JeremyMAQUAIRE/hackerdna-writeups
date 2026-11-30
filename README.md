@@ -14,6 +14,7 @@ Je laisse volontairement de côté les flags, mots de passe et chemins secrets. 
 | 02 | Secrets in Source | [Lire](./secrets_in_source/README.md) | [Ouvrir](https://hackerdna.com/labs/secrets-in-source) |
 | 03 | Secrets in Source 2 | [Lire](./secrets_in_source_2/README.md) | [Ouvrir](https://hackerdna.com/labs/secrets-in-source-2) |
 | 04 | Hack the Login | [Lire](./hack_the_login/README.md) | [Ouvrir](https://hackerdna.com/labs/hack-the-login) |
+| 05 | Hack the Cookie | [Lire](./hack_the_cookie/README.md) | [Ouvrir](https://hackerdna.com/fr/labs/hack-the-cookie) |
 
 ## Ce que je retiens pour l'instant
 
