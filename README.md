@@ -1,29 +1,43 @@
-# HackerDNA — Mes writeups
+# Writeups Pentest — HackerDNA & Root-Me
 
-Je regroupe ici les labs HackerDNA que j'ai terminés, avec les manipulations que j'ai faites et ce que j'en ai retenu.
+Ce dépôt rassemble mes notes et writeups réalisés dans des **environnements d'entraînement autorisés**, avec mes commandes, les indices observés et ce que j'en ai retenu.
 
-Je m'intéresse surtout à la sécurité web pour le moment. L'idée n'est pas de recopier les solutions, mais de garder une trace de mon raisonnement : où j'ai cherché, quel indice m'a mis sur la piste et pourquoi la faille existe.
+Je sépare désormais les deux plateformes : **HackerDNA** et **Root-Me**. Mon objectif est de documenter le raisonnement et la vulnérabilité, sans publier les flags, mots de passe de validation ni autres secrets des challenges.
 
-Je laisse volontairement de côté les flags, mots de passe et chemins secrets. Si vous voulez tenter un lab, vous pouvez donc lire ces notes sans vous faire dévoiler sa réponse.
+## 🧬 HackerDNA
 
-## Les labs
-
-| # | Lab | Writeup | Lab HackerDNA |
+| # | Lab | Writeup | Challenge |
 |---|---|---|---|
-| 01 | Learn 101 | [Lire](./learn-101/README.md) | [Ouvrir](https://hackerdna.com/labs/learn-101) |
-| 02 | Secrets in Source | [Lire](./secrets_in_source/README.md) | [Ouvrir](https://hackerdna.com/labs/secrets-in-source) |
-| 03 | Secrets in Source 2 | [Lire](./secrets_in_source_2/README.md) | [Ouvrir](https://hackerdna.com/labs/secrets-in-source-2) |
-| 04 | Hack the Login | [Lire](./hack_the_login/README.md) | [Ouvrir](https://hackerdna.com/labs/hack-the-login) |
-| 05 | Hack the Cookie | [Lire](./hack_the_cookie/README.md) | [Ouvrir](https://hackerdna.com/fr/labs/hack-the-cookie) |
+| 01 | Learn 101 | [Lire](./hackerdna/learn-101/README.md) | [Ouvrir](https://hackerdna.com/labs/learn-101) |
+| 02 | Secrets in Source | [Lire](./hackerdna/secrets_in_source/README.md) | [Ouvrir](https://hackerdna.com/labs/secrets-in-source) |
+| 03 | Secrets in Source 2 | [Lire](./hackerdna/secrets_in_source_2/README.md) | [Ouvrir](https://hackerdna.com/labs/secrets-in-source-2) |
+| 04 | Hack the Login | [Lire](./hackerdna/hack_the_login/README.md) | [Ouvrir](https://hackerdna.com/labs/hack-the-login) |
+| 05 | Hack the Cookie | [Lire](./hackerdna/hack_the_cookie/README.md) | [Ouvrir](https://hackerdna.com/fr/labs/hack-the-cookie) |
 
-## Ce que je retiens pour l'instant
+## 🏴 Root-Me
 
-Les premiers exercices m'ont montré qu'il ne faut pas forcément un outil compliqué pour repérer un problème. Parfois, regarder le HTML ou un fichier JavaScript suffit à comprendre ce qui ne va pas.
+| # | Challenge | Domaine | Writeup |
+|---|---|---|---|
+| 01 | Ne cherchez pas trop compliqué | Réaliste / Web | [Lire](./root-me/ne-cherchez-pas-trop-complique/README.md) |
 
-Il y a aussi une différence importante entre cacher quelque chose dans l'interface et réellement le protéger sur le serveur. C'est un point qui revient dans plusieurs de ces labs.
+## Organisation du dépôt
 
-Je compléterai ce dépôt au fil des exercices, en gardant des explications simples et des exemples utiles.
+```text
+hackerdna/
+  learn-101/
+  secrets_in_source/
+  secrets_in_source_2/
+  hack_the_login/
+  hack_the_cookie/
+root-me/
+  ne-cherchez-pas-trop-complique/
+README.md
+```
+
+## Ce que je retiens
+
+Il n'est pas nécessaire de commencer par des outils complexes : lire le HTML, observer les réponses HTTP et vérifier les contrôles d'accès peut suffire. Les protections doivent être appliquées **côté serveur**, notamment sur toutes les méthodes HTTP pertinentes.
 
 ---
 
-Ces tests sont réalisés sur les environnements prévus par [HackerDNA](https://hackerdna.com), dans un cadre d'apprentissage. Aucun flag ni secret de lab n'est publié.
+Les manipulations sont réalisées sur les plateformes de formation [HackerDNA](https://hackerdna.com) et [Root-Me](https://www.root-me.org/) dans leur cadre autorisé. Aucun flag ou secret de validation n'est publié.
